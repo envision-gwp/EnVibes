@@ -4,7 +4,7 @@
 
 /* --- Constants --- */
 const AUTH_KEY = 'envibes_auth_v1';
-const USERS_KEY = 'envibes_users_v2';
+const USERS_KEY = 'envibes_users_v3';
 const ADMIN_PIN = '1fbyep';
 
 /* --- Default User List (from attendance-records) --- */
@@ -103,7 +103,14 @@ const DEFAULT_USERS = [
     {name:"최성진",department:"비전기술",pin:"1055"},
     {name:"최준한",department:"품질관리",pin:"5571"},
     {name:"최학범",department:"광학기술",pin:"0691"},
-    {name:"최희진",department:"솔루션영업",pin:"6442"}
+    {name:"최희진",department:"솔루션영업",pin:"6442"},
+    {name:"이여규",department:"솔루션영업",pin:"2520"},
+    {name:"윤유찬",department:"비전기술",pin:"7062"},
+    {name:"최세현",department:"비전기술",pin:"1350"},
+    {name:"김태강",department:"AE",pin:"4698"},
+    {name:"김민수",department:"OMT",pin:"1086"},
+    {name:"김보영",department:"제조기술",pin:"9137"},
+    {name:"박솔뫼",department:"제조기술",pin:"8776"}
 ];
 
 /* ==========================================================================
